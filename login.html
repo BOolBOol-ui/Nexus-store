@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Log In | NEXUS STORE</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/auth.css"></head>
+<body><main class="split">
+<section class="hero"><h1 class="logo">NEXUS STORE</h1><p>Your next game starts here.</p></section>
+<section class="panel"><form id="loginForm" novalidate>
+<h2>Log In</h2>
+<div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><small class="err"></small></div>
+<div class="field"><label for="password">Password</label><div class="pw"><input id="password" type="password" autocomplete="current-password"><button type="button" class="eye" aria-label="Show or hide password"><i class="fa-solid fa-eye"></i></button></div><small class="err"></small></div>
+<p class="err" id="formErr"></p>
+<button class="btn" type="submit">Log In</button>
+<p class="alt">New here? <a href="signup.html">Sign up</a></p>
+</form></section></main>
+<script src="js/auth.js"></script></body></html>

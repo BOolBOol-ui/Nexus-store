@@ -1,0 +1,14 @@
+/* كل الألوان والخطوط هنا - غيّرها من المتغيرات */
+:root{--bg:#07071a;--surface:#11122b;--line:#2a2c55;--text:#e8e9ff;--muted:#8d90b8;
+--purple:#a855f7;--cyan:#22d3ee;--danger:#ff5c7a;--ok:#34d399;--radius:14px;
+--glow:0 0 18px rgba(168,85,247,.6);--head:'Orbitron',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+a{color:var(--cyan);text-decoration:none}
+.logo{font-family:var(--head);font-weight:900;letter-spacing:2px;background:linear-gradient(90deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{font:600 .95rem 'Poppins',sans-serif;color:#fff;border:0;border-radius:10px;padding:.75rem 1.4rem;cursor:pointer;background:linear-gradient(90deg,var(--purple),var(--cyan));transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:var(--glow)}
+.btn.sm{padding:.45rem .9rem;font-size:.8rem}
+.stars{color:#fbbf24}.stars em{color:var(--muted);font-style:normal;font-size:.8rem}
+.err{display:block;color:var(--danger);font-size:.78rem;min-height:1em}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

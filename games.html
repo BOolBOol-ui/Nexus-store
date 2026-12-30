@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Games | NEXUS STORE</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/games.css"></head>
+<body>
+<div class="bg"></div><div class="bg"></div><div class="overlay"></div>
+<header class="nav"><h1 class="logo">NEXUS STORE</h1>
+<span>Welcome, <b id="who"></b></span>
+<button class="btn sm" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button></header>
+<section class="tools">
+<input id="search" type="search" placeholder="Search games..." aria-label="Search games">
+<button class="chip active" data-cat="All">All</button>
+<button class="chip" data-cat="Football">Football</button>
+<button class="chip" data-cat="Action">Action</button></section>
+<main class="grid" id="grid"></main>
+<aside class="detail" role="dialog" aria-label="Game details">
+<button class="close" id="close" aria-label="Close">✕</button>
+<h2 id="dName"></h2><small class="cat" id="dCat"></small>
+<div class="stars" id="dStars"></div><p id="dDesc"></p>
+<div class="row"><b id="dPrice"></b><button class="btn" id="buy">Buy Now</button></div></aside>
+<script src="js/data.js"></script><script src="js/games.js"></script></body></html>

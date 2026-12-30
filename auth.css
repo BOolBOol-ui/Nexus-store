@@ -1,0 +1,15 @@
+/* تصميم Split: خلفية Gaming + الفورم */
+.split{display:grid;grid-template-columns:1.1fr 1fr;min-height:100vh}
+.hero{display:flex;flex-direction:column;justify-content:center;padding:3rem;
+background:radial-gradient(circle at 20% 20%,rgba(168,85,247,.5),transparent 55%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.4),transparent 55%),#0b0b22}
+.hero .logo{font-size:clamp(2rem,5vw,3.6rem)}.hero p{color:var(--muted);margin-top:1rem}
+.panel{display:grid;place-items:center;padding:2rem}
+form{width:100%;max-width:400px;display:grid;gap:1rem}
+form h2{font:700 1.6rem var(--head)}
+.field label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.35rem}
+.field input{width:100%;padding:.8rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;outline:0;transition:.3s}
+.field input:focus{border-color:var(--cyan);box-shadow:0 0 12px rgba(34,211,238,.4)}
+.pw{position:relative}.pw input{padding-right:2.8rem}
+.eye{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);cursor:pointer}
+.ok{color:var(--ok);font-size:.85rem}.alt{text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:800px){.split{grid-template-columns:1fr}.hero{padding:2rem;min-height:30vh}}
